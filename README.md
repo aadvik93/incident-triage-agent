@@ -106,6 +106,14 @@ builder can slice the data any way you like.
 See the attached demo video — it shows a live run, the resulting trace
 (flame graph with all 6 spans and their attributes), and the dashboard.
 
+## AI assistance disclosure
+
+Per hackathon rule #7, this project was built with the help of Claude
+(Anthropic's AI assistant) — for writing and debugging code, troubleshooting
+the SigNoz/Foundry setup, and drafting this README and the accompanying
+blog post. All architecture decisions, testing, and final review were done
+by me.
+
 ## Judging criteria — how this project addresses them
 
 - **Best use of SigNoz:** traces, dashboards, and alerts all built on custom
